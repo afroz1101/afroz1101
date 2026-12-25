@@ -1,4 +1,16 @@
-# Hi, I'm Afroz Mohd 👋
+<p align="center">
+  <img src="banner.png" alt="Afroz Mohd — Data Science, Machine Learning, Deep Learning" width="100%" />
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/mohd-afroz"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=2DD4BF&center=true&vCenter=true&width=760&lines=Machine+Learning+%7C+Deep+Learning;Python+%7C+SQL+%7C+AWS+%7C+Azure;Turning+raw+data+into+decisions;M.S.+Data+Science%2C+Montclair+State+University" alt="Typing animation: Machine Learning, Deep Learning, Python, SQL, AWS, Azure" /></a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=afroz1101&label=Profile%20views&color=14b8a6&style=flat" alt="Profile views" />
+  <a href="https://www.linkedin.com/in/mohd-afroz"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
+  <img src="https://img.shields.io/badge/Open%20to-Data%20Scientist%20%7C%20ML%20Engineer%20%7C%20Data%20Analyst-14b8a6?style=flat" alt="Open to Data Scientist, ML Engineer and Data Analyst roles" />
+</p>
 
 ### Data Science Graduate | Machine Learning | Deep Learning | AWS & Azure
 
@@ -80,7 +92,43 @@ flowchart LR
 - Looking for entry-level **Data Scientist**, **Machine Learning Engineer** and **Data Analyst** opportunities
 - Strengthening my portfolio with clearer documentation and reproducible projects
 
+## 📊 GitHub at a glance
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=afroz1101&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0b1226&title_color=2dd4bf&icon_color=2dd4bf&text_color=e2e8f0" alt="Afroz Mohd GitHub stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=afroz1101&layout=compact&theme=tokyonight&hide_border=true&bg_color=0b1226&title_color=2dd4bf&text_color=e2e8f0" alt="Most used languages" height="165" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=afroz1101&theme=tokyonight&hide_border=true&background=0B1226&ring=2DD4BF&fire=2DD4BF&currStreakLabel=2DD4BF" alt="GitHub contribution streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=afroz1101&bg_color=0b1226&color=2dd4bf&line=14b8a6&point=ffffff&area=true&hide_border=true" alt="Contribution activity graph" width="100%" />
+</p>
+
+## 🧰 Tech stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,mysql,tensorflow,pytorch,django,flask,react,aws,azure,git,github,vscode&theme=dark" alt="Python, MySQL, TensorFlow, PyTorch, Django, Flask, React, AWS, Azure, Git, GitHub, VS Code" />
+</p>
+
+<details>
+<summary>⚡ A few quick facts about me</summary>
+
+- 🎓 M.S. in Data Science, Montclair State University (May 2026), GPA 3.81/4.00
+- 🏆 1st Prize at ProjectExpo 2024 for wildlife detection from animal sounds
+- 📚 Published at IEEE ICSES 2023 on deep learning for wildlife conservation
+- ☁️ Certified across AWS Academy and Microsoft Azure data and AI fundamentals
+- 📍 Based in Jersey City, NJ, and open to Data Scientist, ML Engineer and Data Analyst roles
+
+</details>
+
 ## 📫 Connect
 
 - [LinkedIn](https://www.linkedin.com/in/mohd-afroz)
 - [GitHub](https://github.com/afroz1101)
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1226,100:14b8a6&height=110&section=footer" alt="" width="100%" />
+</p>
