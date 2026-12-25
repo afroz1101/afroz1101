@@ -104,7 +104,7 @@ flowchart LR
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=afroz1101&bg_color=0b1226&color=2dd4bf&line=14b8a6&point=ffffff&area=true&hide_border=true" alt="Contribution activity graph" width="100%" />
+  <img src="https://ghchart.rshah.org/14b8a6/afroz1101" alt="GitHub contribution chart" width="100%" />
 </p>
 
 ## 🧰 Tech stack
